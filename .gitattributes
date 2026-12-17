@@ -1,2 +1,15 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Markdown 与文档一律以 LF 入库（Windows 上 checkout 会转成 CRLF）
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.ps1 text eol=lf
+
+# 二进制文件不做行尾转换
+*.zip binary
+*.jpg binary
+*.png binary
+*.webp binary
