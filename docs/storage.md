@@ -31,6 +31,8 @@ animewifex_gacha/
     "single_pickup": true,
     "single_target": "约会大作战!五河琴里.jpg",
     "work_up": "约会大作战",
+    "work_count": 4,
+    "single_work_count": 0,
     "auto_pick_count": 1,
     "punish_until": "2026-11-01",
     "pending": {
@@ -54,6 +56,8 @@ animewifex_gacha/
 | `single_pickup` | 是否把 Pick Up 运用到单抽（回答过「是」为 true） |
 | `single_target` | `single_pickup` 这份答案绑定的 Pick Up 目标；与当前 `pickup` 不一致时答案作废 |
 | `work_up` | 「up on」作品加权的**作品名**（图库原名），单抽与十连都按它算概率池 |
+| `work_count` | 十连抽距上次命中作品池的累计抽数（命中即清零），驱动作品池的软保底 / 硬保底 |
+| `single_work_count` | 单抽自己的作品池累计抽数（与十连分开计，命中即清零） |
 | `ask` | 待回答的「是否运用至单抽」问题（跨天失效） |
 | `pending` | 待用户回复数字选择的列表（`gacha`=十连结果 / `pickup`=Pick Up 候选），跨天失效 |
 | `auto_pick_count` | 累计「十连超时被 bot 自动选择」的次数；攒够 3 次触发惩罚并清零 |
