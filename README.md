@@ -269,7 +269,7 @@ ANIMEWIFEX_GACHA_OFFICIAL_BUTTONS=true        # 官方接口下是否挂内联�
 | [数据存储](docs/storage.md) | 各 JSON 文件结构与字段含义 |
 | [兼容性](docs/compat.md) | 能力探测表、已验证环境矩阵 |
 | [代码结构](docs/architecture.md) | 分层与模块职责 |
-| [更新记录](docs/changelog.md) | 从 3.0.0 起的完整详细更新记录 |
+| [更新记录](docs/changelog.md) | 从 `v3.0.0` 起的完整详细更新记录 |
 
 ## 与 Lite 版 / 完整版的关系
 
